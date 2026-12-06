@@ -1,0 +1,126 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #2b2f1d;
+  background: #f8f4ea;
+}
+img { max-width: 100%; }
+a { color: #8a6a22; }
+h1, h2, h3 { font-weight: normal; }
+h2 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #3a4522;
+  margin: 0 0 30px;
+}
+
+.container { width: 90%; max-width: 1000px; margin: 0 auto; }
+.narrow { max-width: 760px; }
+.center { text-align: center; }
+.small { font-size: 14px; }
+.section { padding: 50px 0; }
+.alt { background: #efe8d6; }
+
+#main-header { background: #232b14; border-bottom: 3px solid #c9ab6b; padding: 10px 0; }
+#main-header .container:after { content: ""; display: block; clear: both; }
+.brand { float: left; }
+.brand img { height: 46px; display: block; }
+nav { float: right; }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li { display: inline-block; }
+nav a {
+  display: block;
+  padding: 12px 14px;
+  color: #e3cb93;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+nav a:hover, nav a.active { color: #ffffff; border-bottom: 2px solid #c9ab6b; } 
+
+#hero {
+  background: #323c1e;
+  color: #e3cb93;
+  text-align: center;
+  padding: 60px 20px 70px;
+  border-bottom: 3px solid #c9ab6b;
+}
+.hero-logo { width: 260px; }
+.tagline { font-size: 30px; letter-spacing: 6px; text-transform: uppercase; color: #c9ab6b; margin: 10px 0 0; }
+
+.btn {
+  display: inline-block;
+  padding: 10px 26px;
+  margin: 6px;
+  background: #c9ab6b;
+  border: 2px solid #c9ab6b;
+  color: #232b14;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+.btn:hover { background: #e3cb93; }
+.btn-outline { background: transparent; color: #c9ab6b; }
+.btn-dark { background: #3a4522; border-color: #3a4522; color: #f8f4ea; }
+.btn-small { text-decoration: none; text-transform: uppercase; letter-spacing: 1px; font-size: 14px; font-weight: bold; }
+
+.cards { text-align: center; font-size: 0; }
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 31%;
+  margin: 1%;
+  background: #ffffff;
+  border: 1px solid #ddd3bb;
+  border-top: 4px solid #c9ab6b;
+  text-align: left;
+  font-size: 17px;
+}
+.card-text { padding: 16px 18px; }
+.card h3 { margin: 0 0 6px; text-transform: uppercase; letter-spacing: 2px; color: #3a4522; }
+.price { color: #8a6a22; font-weight: bold; }
+
+.photo { display: block; width: 100%; height: 210px; object-fit: cover; }   /* every photo has the same size */
+.gallery { text-align: center; font-size: 0; margin-bottom: 26px; }
+.dish { display: inline-block; width: 31%; height: 190px; margin: 1%; border: 3px solid #c9ab6b; }
+
+.visit { background: #323c1e; color: #e3cb93; text-align: center; }
+.visit h2 { color: #c9ab6b; }
+.address { font-size: 24px; letter-spacing: 2px; text-transform: uppercase; text-align: center; }
+.page-title { background: #323c1e; color: #c9ab6b; text-align: center; padding: 34px 0; border-bottom: 3px solid #c9ab6b; }
+.page-title h1 { margin: 0; text-transform: uppercase; letter-spacing: 6px; }
+.box { background: #efe8d6; border-left: 4px solid #c9ab6b; padding: 10px 16px; margin: 12px 0; }
+
+.menu-img { display: block; width: 100%; margin: 0 auto 24px; border: 3px solid #c9ab6b; }
+
+.two-col { text-align: center; font-size: 0; }
+.col { display: inline-block; vertical-align: top; width: 47%; margin: 1%; text-align: left; font-size: 17px; }
+.form label, .form legend { display: block; margin: 12px 0 4px; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: #3a4522; }
+#room-form input, #table-form input, #table-form select, #table-form textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #c9ab6b;
+  background: #ffffff;
+  font-size: 16px;
+}
+#room-form fieldset { border: 1px solid #c9ab6b; padding: 6px 12px 10px; margin-top: 12px; }
+.form .choice { display: block; margin: 6px 0; font-size: 16px; text-transform: none; letter-spacing: 0; }
+#room-form .choice input { width: auto; margin-right: 8px; }
+.form button { margin-top: 18px; }
+
+#main-footer { background: #232b14; color: #e3cb93; text-align: center; padding: 26px 10px; border-top: 3px solid #c9ab6b; }
+#main-footer p { margin: 3px 0; }
+.footer-name { color: #c9ab6b; text-transform: uppercase; letter-spacing: 4px; }
+
+@media (max-width: 700px) {
+  .brand, nav { float: none; text-align: center; }
+  .brand img { margin: 0 auto 6px; }
+  nav a { padding: 8px 8px; letter-spacing: 1px; font-size: 14px; }
+  .card, .dish, .col { width: 98%; }
+}

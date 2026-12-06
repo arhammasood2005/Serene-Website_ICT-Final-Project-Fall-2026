@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Serene Hotel &amp; Restaurant</title>
+  <link rel="icon" type="image/svg+xml" href="images/emblem.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header id="main-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="images/logo-horizontal.svg" alt="Serene Hotel &amp; Restaurant logo"></a>
+      <nav>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-title">
+    <h1>Contact &amp; Booking</h1>
+  </section>
+
+  <section class="section">
+    <div class="container narrow">
+      <h2>Find Us</h2>
+      <p class="address">Gate 2, Sundar Industrial Estate</p>
+      <p class="center"><strong>Phone:</strong> +92 314 3564026 &nbsp;|&nbsp; <strong>Email:</strong> serenehotel@gmail.com</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3409.685988910772!2d74.18943277492868!3d31.284779958744995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391855bb09f515d7%3A0x908e0183d1542683!2sAl-Lashar%20Hotel%20%26%20Restaurant!5e0!3m2!1sen!2s!4v1796571352940!5m2!1sen!2s"
+       width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" width="100%" height="260" style="border:0;"></iframe>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <div class="two-col">
+        <div class="col" id="book-room">
+          <h2>Book a Room</h2>
+          <form action="#" method="post" id="room-form" class="form">
+            <label for="rname">Your name</label>
+            <input type="text" id="rname" name="name" placeholder="Full name">
+
+            <label for="rphone">Phone number</label>
+            <input type="tel" id="rphone" name="phone" placeholder="03XX XXXXXXX">
+
+            <fieldset>
+              <legend>Choose your room</legend>
+            <label class="choice"><input type="radio" name="room" value="Standard Room" checked> Standard Room &mdash; PKR 3500 per night</label>
+            <label class="choice"><input type="radio" name="room" value="Deluxe Room"> Deluxe Room &mdash; PKR 5000 per night</label>
+            <label class="choice"><input type="radio" name="room" value="Executive Suite"> Executive Suite &mdash; PKR 8000 per night</label>
+            </fieldset>
+
+            <label for="checkin">Check-in date</label>
+            <input type="date" id="checkin" name="checkin">
+
+            <label for="checkout">Check-out date</label>
+            <input type="date" id="checkout" name="checkout">
+
+            <label for="rguests">Number of guests</label>
+            <input type="number" id="rguests" name="guests" min="1" value="1">
+
+            <button type="submit" class="btn btn-dark">Book Room</button>
+          </form>
+        </div>
+        <div class="col" id="reserve-table">
+          <h2>Reserve a Table</h2>
+          <form action="#" method="post" id="table-form" class="form">
+            <label for="tname">Your name</label>
+            <input type="text" id="tname" name="name" placeholder="Full name">
+
+            <label for="tphone">Phone number</label>
+            <input type="tel" id="tphone" name="phone" placeholder="03XX XXXXXXX">
+
+            <label for="tdate">Date</label>
+            <input type="date" id="tdate" name="date">
+
+            <label for="ttime">Time</label>
+            <input type="time" id="ttime" name="time">
+
+            <label for="tguests">Number of guests</label>
+            <select id="tguests" name="guests">
+              <option>1 - 2</option>
+              <option>3 - 4</option>
+              <option>5 - 8</option>
+              <option>9 or more</option>
+            </select>
+
+            <label for="request">Special request (optional)</label>
+            <textarea id="request" name="request" rows="3" placeholder="For example: birthday, quiet corner"></textarea>
+
+            <button type="submit" class="btn btn-dark">Reserve Table</button>
+          </form>
+        </div>
+  </section>
+
+  <footer id="main-footer">
+    <p class="footer-name">Serene Hotel &amp; Restaurant</p>
+    <p>Gate 2, Sundar Industrial Estate</p>
+    <p class="small">All prices are exclusive of tax. &copy; 2026 &mdash; ICT Final Project.</p>
+  </footer>
+
+</body>
+</html>
