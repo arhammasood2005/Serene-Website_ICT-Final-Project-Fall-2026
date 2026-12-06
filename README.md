@@ -29,12 +29,12 @@ Serene-Hotel-Website/
 ├── css/
 │   └── style.css
 ├── images/
-│   ├── logo files (.svg)
-│   ├── room-1.jpg ... room-3.jpg
-│   ├── dish-1.jpg ... dish-6.jpg
-│   ├── menu-page-1.jpg ... menu-page-4.jpg
-│   └── deals.jpg
-└── README.md
+    ├── logo files (.svg)
+    ├── room-1.jpg ... room-3.jpg
+    ├── dish-1.jpg ... dish-6.jpg
+    ├── menu-page-1.jpg ... menu-page-4.jpg
+    └── deals.jpg
+
 ```
 
 ## How to Run
