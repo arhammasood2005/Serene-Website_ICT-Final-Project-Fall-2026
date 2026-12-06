@@ -8,6 +8,8 @@ Visitors can see the hotel's three room classes and dishes, read the menu and sp
 **Target users**: families, friends, office workers and travellers.
 
 ## Pages
+| File | Content |
+|------|---------|
 | `index.html` |Home: welcome, navigation menu, three room classes, dish photos
 | `about.html` | About the business and about the website |
 | `menu.html` | Menu: special deals and full menu shown as pictures |
