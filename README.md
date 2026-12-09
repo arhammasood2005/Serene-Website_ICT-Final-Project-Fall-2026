@@ -1,7 +1,7 @@
 # Serene Hotel & Restaurant Website
 
 ## Project Description
-A simple multi-page static website for **Serene Hotel & Restaurant**, made with HTML and CSS for the ICT Project.
+A simple multi-page based static website for **Serene Hotel & Restaurant**, made with HTML and CSS for the ICT Project.
 Visitors can see the hotel's three room classes and dishes, read the menu and special deals, and book a room or reserve a table from the contact page.
 
 **Purpose**: to present the hotel and restaurant online and let customers book a room or reserve a table.
